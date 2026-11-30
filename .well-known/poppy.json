@@ -1,0 +1,16 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "terra_luxe",
+    "domain": "d4nny6373nice.github.io"
+  },
+  "agent": {
+    "protocols": [
+      {
+        "type": "poppy",
+        "endpoint": "https://endpoint-trial.cognigy.ai/poppy/v1/c731f368fbce988ff3f52ad71d8b45795be9db1796cdd0e82f4eebfc4cec40f7/conversations",
+        "description": "Jeffrey is the AI concierge for Terra Luxe Hotels. Personal agents can use Jeffrey to check room availability and make new hotel bookings, confirm or look up existing bookings, book spa treatments, and get hotel information such as facilities, check-in times and nearby restaurant recommendations. General questions are answered as a guest; booking lookups and changes need the customer to sign in. Jeffrey confirms key details before any booking is made."
+      }
+    ]
+  }
+}
